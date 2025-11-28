@@ -1,7 +1,7 @@
 export default {
-  resource: 'admin.plugins',
-  path: '/admin/plugins',
+  resource: "admin.adminPlugins",
+  path: "/plugins",
   map() {
-    this.route('verify-requests', { path: '/verify-requests' });
+    this.route("verify-requests");
   },
 };
